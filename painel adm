@@ -1,0 +1,39 @@
+Atualize o painel administrativo existente da minha aplicação, implementando a integração automática entre os produtos cadastrados e a seção "Selecionar produtos do PIX".
+
+REGRAS OBRIGATÓRIAS:
+
+1. A seção "Selecionar produtos do PIX" deve buscar diretamente no Supabase todos os produtos cadastrados na tabela de produtos da loja.
+
+2. Todos os produtos que eu cadastrar, editar ou salvar no painel administrativo devem aparecer automaticamente na lista de seleção de produtos do PIX.
+
+3. A lista deve apresentar:
+   - Imagem do produto.
+   - Nome do produto.
+   - Preço do produto.
+   - Identificação ou ID do produto.
+   - Caixa de seleção para ativar ou desativar o produto no PIX.
+
+4. Quando eu cadastrar um produto novo e salvar no Supabase, ele deverá aparecer automaticamente na seleção do PIX, sem precisar cadastrar novamente.
+
+5. Quando eu editar o nome, a imagem ou o preço de um produto, essas informações também deverão ser atualizadas na seleção do PIX.
+
+6. Os produtos excluídos da loja não deverão continuar aparecendo como produtos disponíveis para seleção no PIX.
+
+7. A seleção dos produtos do PIX deverá ser salva no Supabase, permanecendo mesmo depois de atualizar a página ou sair e entrar novamente no painel administrativo.
+
+8. Não criar uma segunda tabela de produtos. Utilizar a tabela de produtos que já existe no meu Supabase.
+
+9. Caso seja necessário armazenar quais produtos estão habilitados para o PIX, utilizar uma tabela ou estrutura de relacionamento própria, vinculada ao ID original de cada produto.
+
+10. Respeitar integralmente as configurações de segurança, autenticação e políticas RLS do Supabase.
+
+11. Implementar carregamento automático dos produtos ao abrir a seção do PIX e permitir atualizar a lista após cadastrar ou editar produtos.
+
+12. Não utilizar produtos fictícios, exemplos ou dados estáticos. A lista deverá conter exclusivamente os produtos reais cadastrados no Supabase.
+
+IMPORTANTE:
+Não alterar o layout geral da loja, não remover funcionalidades existentes e não modificar outras partes do painel administrativo.
+
+Manter todas as funcionalidades atuais do painel ADM e apenas corrigir e implementar essa integração entre os produtos cadastrados e a seleção de produtos do PIX.
+
+Antes de finalizar, verificar se a leitura, seleção e gravação dos produtos estão funcionando corretamente com o Supabase.
