@@ -1,0 +1,16 @@
+ATUALIZAÇÃO ADICIONAL — CONFIGURAÇÃO DO PIX NO PAINEL ADMINISTRATIVO
+
+Modificar a seção de configuração do PIX no painel ADM conforme estas regras:
+
+1. Remover o campo de nome do PIX.
+2. Remover o campo de nome do titular.
+3. Remover campos de descrição, identificação ou informações adicionais.
+4. Manter somente um campo de texto para inserir a CHAVE PIX.
+5. Adicionar um botão "Salvar chave PIX".
+6. Salvar a chave PIX no Supabase.
+7. Ao abrir novamente o painel ADM, carregar automaticamente a chave PIX que já foi salva.
+8. Utilizar essa mesma chave PIX no processo de pagamento da loja.
+9. Não exigir nome, CPF, CNPJ, e-mail ou telefone junto com a chave.
+10. Não alterar nenhuma outra funcionalidade do site.
+
+IMPORTANTE: A configuração do PIX deverá ter exclusivamente um campo para a chave PIX e um botão para salvar. Nada além disso.
